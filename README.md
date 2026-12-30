@@ -8,6 +8,13 @@ Free, commercial-use-ready 3D anatomy reference assets for **3D artists, figure 
 - **4 Layered Gesture Studies (.ora / OpenRaster)** (`Humanome-Gesture-Layers.zip`, 3.2 MB): Separate skin, muscle, and bone layers ready for Krita, Clip Studio Paint, Procreate, and Photoshop. Download: https://public.db.founden.co/6a50dc8807a33ca657c51144/tablet-labs/cd239f21f9b42e33fb25/Humanome-Gesture-Layers.zip
 - **Pose Pairs 31-Pose Reference Pack** (`Humanome-Pose-Pairs.zip`, 729 KB): 31 matching silhouette, muscle, and skeleton plates for timed figure-drawing drills and game character blocking. Download: https://public.db.founden.co/6a50dc8807a33ca657c51144/tablet-labs/1fb2b586199769b23f04/Humanome-Pose-Pairs.zip
 
+## Public Mirrors
+
+- **itch.io Game Assets (Free):** https://humanome.itch.io/free-layered-muscle-gesture-31-pose-anatomy-reference-pack-cc-by-sa-40
+- **OpenGameArt.org (CC BY-SA 4.0):** https://opengameart.org/content/humanome-layered-muscle-gesture-studies-and-31-pose-anatomy-reference-pack
+- **Zenodo DataCite DOI (`10.5281/zenodo.25791249`):** https://zenodo.org/records/25791249
+- **Internet Archive:** https://archive.org/details/humanome-3d-rigged-skeleton-muscle-pose-reference-pack-2027
+
 ## Anatomy Pose 1.0.1 Desktop & Mobile App ($24.99 once, no subscription)
 
 Need the full offline pose studio with swelling muscles, local photo-to-pose matching, layered PSD/PNG/GLB exports, always-on-top window beside your drawing app, and 9 languages (English, Spanish, Portuguese, German, French, Italian, Dutch, Japanese, Korean)?

@@ -29,3 +29,23 @@ Need the full offline pose studio with swelling muscles, local photo-to-pose mat
 
 Released under **CC BY-SA 4.0**. Free to use in illustrations, 3D scenes, medical visuals, and commercial indie games.
 Adapted from Z-Anatomy and BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 4.0.
+
+## Test How the 64-Joint Rig Deforms in Motion (For Animators)
+
+![Humanome 3D Anatomy Rig Motion Stress Test](https://raw.githubusercontent.com/founden-bot/muscle-map/965aeb379d547549e20c6856534b5a64e0451875/blender/humanome-rig-motion-preview-1.0.gif)
+
+Working animators can scrub 6 real shot stress tests frame by frame (Walk cycle, Deep crouch 122 deg, Overhead reach 168 deg, Straight punch 128 deg forearm pronation + torso twist, Run stride, Forearm grip) or test any custom Pose A to Pose B transition interactively in the browser:
+
+- **Interactive Browser Motion Test & Honest Limits**: https://humanome.co/anatomy-for-artists/animation-reference
+- **Free Animated 64-Joint Skeleton Test Rig (.glb, 6 clips, CC BY-SA 4.0)**: https://humanome.co/downloads/animated-skeleton-test-rig.glb
+- **Live Animated 3D Models on Sketchfab (play & orbit in 3D)**:
+  - Animated Ecorche Rig (4 clips, 356 muscles + 251 bones): https://sketchfab.com/3d-models/animated-ecorche-rig-walk-crouch-reach-punch-41390f03b46a4994820c8312d3a54daa
+  - Animated 64-Joint Skeleton Rig (6 clips): https://sketchfab.com/3d-models/animated-64-joint-skeleton-rig-6-motion-tests-e4bdd6e76bff48a487be9d4674cc9ad0
+
+![4x4 Keyframe Motion Breakdown Sheet](https://raw.githubusercontent.com/founden-bot/muscle-map/0a48b947c417b7b24d8217c5e9c9939cffdfa11d/blender/humanome-motion-breakdown-sheet-1.0.jpg)
+
+### Honest Rig Limits
+- One lean adult male body only (no female figure, child, heavy build, or aged body).
+- No facial rig/blendshapes, hair, clothes, or skin texture maps.
+- No soft-tissue jiggle or skin-wrinkle maps at extreme 122 deg folds.
+- Full ~40 MB Blender 5.3+ `.blend` (~600 objects) runs ~13 fps live IK on Apple M5 Pro with all muscles visible (hide Muscles collection to block fast on the skeleton). Not a game-engine LOD rig.

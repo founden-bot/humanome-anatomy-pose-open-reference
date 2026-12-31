@@ -49,3 +49,10 @@ Working animators can scrub 6 real shot stress tests frame by frame (Walk cycle,
 - No facial rig/blendshapes, hair, clothes, or skin texture maps.
 - No soft-tissue jiggle or skin-wrinkle maps at extreme 122 deg folds.
 - Full ~40 MB Blender 5.3+ `.blend` (~600 objects) runs ~13 fps live IK on Apple M5 Pro with all muscles visible (hide Muscles collection to block fast on the skeleton). Not a game-engine LOD rig.
+
+## Free Web Studio & Paid Full Upgrades
+
+- **Save custom poses free in the 3D browser studio:** [Create a free Humanome account](https://humanome.co/login?mode=signup&utm_source=github&utm_medium=artist-oer&utm_campaign=anatomy-pose) or launch [Anatomy for Artists](https://humanome.co/anatomy-for-artists?utm_source=github&utm_medium=artist-oer&utm_campaign=anatomy-pose) directly.
+- **Full Rigged Blender Anatomy Figure (356 muscles + skeleton + skin, 31 poses, $29 once):** [Gumroad](https://humanome.gumroad.com/l/anatomy-figure-blender) · [itch.io](https://humanome.itch.io/anatomy-figure-blender)
+- **Anatomy Pose 1.0.1 Offline Desktop App (Windows, Apple-notarized Mac, Linux, $24.99 once):** [itch.io](https://humanome.itch.io/anatomy-pose) · [Gumroad](https://humanome.gumroad.com/l/anatomy-pose)
+- **Spring 2027 College A&P & Pre-Nursing Printable Study Bundles:** [Complete A&P I & II Bundle ($12.99 on Gumroad)](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle) · [A&P I & II on itch.io ($12.99)](https://humanome.itch.io/spring-2027-ap-study-bundle) · [TEAS 7 & HESI A2 Study Pack ($9.99 on Gumroad)](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)

@@ -62,3 +62,9 @@ Working animators can scrub 6 real shot stress tests frame by frame (Walk cycle,
 - **Full Rigged Blender Anatomy Figure (356 muscles + skeleton + skin, 31 poses, $29 once):** [Gumroad](https://humanome.gumroad.com/l/anatomy-figure-blender) · [itch.io](https://humanome.itch.io/anatomy-figure-blender)
 - **Anatomy Pose 1.0.1 Offline Desktop App (Windows, Apple-notarized Mac, Linux, $24.99 once):** [itch.io](https://humanome.itch.io/anatomy-pose) · [Gumroad](https://humanome.gumroad.com/l/anatomy-pose)
 - **Spring 2027 College A&P & Pre-Nursing Printable Study Bundles:** [Complete A&P I & II Bundle ($12.99 on Gumroad)](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle) · [A&P I & II on itch.io ($12.99)](https://humanome.itch.io/spring-2027-ap-study-bundle) · [TEAS 7 & HESI A2 Study Pack ($9.99 on Gumroad)](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack) ([also on itch.io](https://humanome.itch.io/spring-2027-teas-hesi-anatomy-pack))
+
+## New: 3D Clinical Organs & Joints Pack (12 Named Models, GLB + OBJ + 36 PNG Plates)
+
+- **Free 2-Model Clinical Trial (Cut-Open Kidney + Knee Joint, GLB + OBJ/MTL + 6 PNGs):** [Download v1.3.0-organs-joints-trial](https://github.com/founden-bot/humanome-anatomy-pose-open-reference/releases/tag/v1.3.0-organs-joints-trial)
+- **Full 12-Model Pack ($29, 437 named parts, 400,772 triangles, 36 labeled PNG plates):** [Gumroad](https://humanome.gumroad.com/l/3d-organs-joints-pack) | [itch.io](https://humanome.itch.io/3d-organs-joints-pack) | [Live 3D previews & specs](https://humanome.co/anatomy-models/3d-pack)
+- **Complete 3D Anatomy Creator & Educator Bundle ($59, save $68 off $127 across all 5 Humanome 3D packs):** [Gumroad](https://humanome.gumroad.com/l/complete-3d-anatomy-bundle)

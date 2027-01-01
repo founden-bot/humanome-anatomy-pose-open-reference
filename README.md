@@ -2,9 +2,15 @@
 
 Free, commercial-use-ready 3D anatomy reference assets for **3D artists, figure illustrators, medical illustrators, and indie game developers**.
 
+## Animated arm for Blender
+
+[Get the free arm study](https://github.com/founden-bot/humanome-anatomy-pose-open-reference/releases/tag/v1.2.0). Change the hand position in the shot and take the edited Action to the full figure. The ZIP includes the native rig and the transfer instructions for Blender 4.5 LTS and 5.3.
+
+![Arm and full model, the same animation](https://github.com/founden-bot/humanome-anatomy-pose-open-reference/releases/download/v1.2.0/curl.gif)
+
 ## What is included
 
-- **Free Rigged Human Skeleton for Blender 5.3+ & glTF/GLB** (`rigged-skeleton-for-blender.zip`, 6.3 MB): Real human skeleton with IK arm and leg controls, 31 starter poses, and every bone as a named object. Download: https://humanome.co/downloads/rigged-skeleton-for-blender.zip
+- **Free Rigged Human Skeleton for Blender 4.5 LTS and 5.3 & glTF/GLB** (`rigged-skeleton-for-blender.zip`, 6.7 MB): Real human skeleton with IK arm and leg controls, 31 starter poses, and every bone as a named object. Download: https://humanome.co/downloads/rigged-skeleton-for-blender.zip
 - **4 Layered Gesture Studies (.ora / OpenRaster)** (`Humanome-Gesture-Layers.zip`, 3.2 MB): Separate skin, muscle, and bone layers ready for Krita, Clip Studio Paint, Procreate, and Photoshop. Download: https://public.db.founden.co/6a50dc8807a33ca657c51144/tablet-labs/cd239f21f9b42e33fb25/Humanome-Gesture-Layers.zip
 - **Pose Pairs 31-Pose Reference Pack** (`Humanome-Pose-Pairs.zip`, 729 KB): 31 matching silhouette, muscle, and skeleton plates for timed figure-drawing drills and game character blocking. Download: https://public.db.founden.co/6a50dc8807a33ca657c51144/tablet-labs/1fb2b586199769b23f04/Humanome-Pose-Pairs.zip
 
